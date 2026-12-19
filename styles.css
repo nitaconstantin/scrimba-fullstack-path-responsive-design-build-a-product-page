@@ -41,6 +41,11 @@ p {
     margin-bottom: 0.5em;
 }
 
+.beta-text,
+.subheading{
+    text-transform: uppercase;
+}
+
 /* =================
     Flex containers
    ================= */
